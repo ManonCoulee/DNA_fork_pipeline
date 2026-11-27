@@ -72,6 +72,6 @@ rule rfd_heatmap:
         CONDA_ENV_DEEPTOOLS
     shell:
         """
-        plotHeatmap -m {input} -o {output.SVG} --colorMap RdBU --refPointLabel IZ
-        plotHeatmap -m {input} -o {output.PDF} --colorMap RdBU --refPointLabel IZ
+        plotHeatmap -m {input} -o {output.SVG} --colorMap seismic --refPointLabel IZ
+        plotHeatmap -m {input} -o {output.PDF} --colorMap seismic --refPointLabel IZ
         """
